@@ -1,0 +1,37 @@
+{
+    "type": "add",
+    "inputs": [
+        {
+            "type": "abs",
+            "input": {
+                "type": "sub",
+                "left": {
+                    "type": "storage",
+                    "storage": "adventofcode:2016/day01",
+                    "path": "end[0]"
+                },
+                "right": {
+                    "type": "storage",
+                    "storage": "adventofcode:2016/day01",
+                    "path": "start[0]"
+                }
+            }
+        },
+        {
+            "type": "abs",
+            "input": {
+                "type": "sub",
+                "left": {
+                    "type": "storage",
+                    "storage": "adventofcode:2016/day01",
+                    "path": "end[2]"
+                },
+                "right": {
+                    "type": "storage",
+                    "storage": "adventofcode:2016/day01",
+                    "path": "start[2]"
+                }
+            }
+        }
+    ]
+}

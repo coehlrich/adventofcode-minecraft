@@ -1,0 +1,1 @@
+execute as @e[tag=2016-day01] at @s run function adventofcode:2016/day01/internal/entity_tick
