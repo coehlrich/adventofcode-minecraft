@@ -1,0 +1,2 @@
+execute store result storage adventofcode:2015/day24 min_count_remaining int 1 run data get storage adventofcode:2015/day24 stack
+execute store result bossbar adventofcode:progress value run data get storage adventofcode:2015/day24 stack

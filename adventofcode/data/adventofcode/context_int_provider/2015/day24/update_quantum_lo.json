@@ -1,0 +1,9 @@
+{
+    "type": "mod",
+    "left": {
+        "type": "storage",
+        "storage": "adventofcode:2015/day24",
+        "path": "stack[-1].quantum_lo_raw"
+    },
+    "right": 100000
+}

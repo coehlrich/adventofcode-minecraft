@@ -1,0 +1,9 @@
+{
+    "type": "div",
+    "left": {
+        "type": "storage",
+        "storage": "adventofcode:2015/day24",
+        "path": "total_weight"
+    },
+    "right": 4
+}

@@ -1,0 +1,29 @@
+{
+    "type": "add",
+    "inputs": [
+        {
+            "type": "mul",
+            "inputs": [
+                {
+                    "type": "storage",
+                    "storage": "adventofcode:2015/day24",
+                    "path": "stack[-1].quantum_hi"
+                },
+                {
+                    "type": "storage",
+                    "storage": "adventofcode:2015/day24",
+                    "path": "stack[-1].present"
+                }
+            ]
+        },
+        {
+            "type": "div",
+            "left": {
+                "type": "storage",
+                "storage": "adventofcode:2015/day24",
+                "path": "stack[-1].quantum_lo_raw"
+            },
+            "right": 100000
+        }
+    ]
+}
