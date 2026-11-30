@@ -1,0 +1,8 @@
+{
+    "type": "add",
+    "inputs": [
+        "adventofcode:2015/day25/row",
+        "adventofcode:2015/day25/col",
+        -1
+    ]
+}

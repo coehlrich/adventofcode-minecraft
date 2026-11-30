@@ -1,0 +1,27 @@
+{
+    "type": "add",
+    "inputs": [
+        {
+            "type": "sub",
+            "left": {
+                "type": "div",
+                "left": {
+                    "type": "mul",
+                    "inputs": [
+                        "adventofcode:2015/day25/n",
+                        {
+                            "type": "add",
+                            "inputs": [
+                                "adventofcode:2015/day25/n",
+                                1
+                            ]
+                        }
+                    ]
+                },
+                "right": 2
+            },
+            "right": "adventofcode:2015/day25/row"
+        },
+        1
+    ]
+}

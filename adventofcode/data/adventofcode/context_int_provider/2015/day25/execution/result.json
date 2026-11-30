@@ -1,0 +1,72 @@
+{
+    "type": "mod",
+    "left": {
+        "type": "add",
+        "inputs": [
+            {
+                "type": "mod",
+                "left": {
+                    "type": "mul",
+                    "inputs": [
+                        {
+                            "type": "mod",
+                            "left": {
+                                "type": "mul",
+                                "inputs": [
+                                    {
+                                        "type": "mod",
+                                        "left": {
+                                            "type": "mul",
+                                            "inputs": [
+                                                "adventofcode:2015/day25/execution/n",
+                                                64
+                                            ]
+                                        },
+                                        "right": 33554393
+                                    },
+                                    64
+                                ]
+                            },
+                            "right": 33554393
+                        },
+                        61
+                    ]
+                },
+                "right": 33554393
+            },
+            {
+                "type": "mod",
+                "left": {
+                    "type": "mul",
+                    "inputs": [
+                        {
+                            "type": "mod",
+                            "left": {
+                                "type": "mul",
+                                "inputs": [
+                                    "adventofcode:2015/day25/execution/n",
+                                    64
+                                ]
+                            },
+                            "right": 33554393
+                        },
+                        41
+                    ]
+                },
+                "right": 33554393
+            },
+            {
+                "type": "mod",
+                "left": {
+                    "type": "mul",
+                    "inputs": [
+                        "adventofcode:2015/day25/execution/n",
+                        53
+                    ]
+                },
+                "right": 33554393
+            }
+        ]
+    },
+    "right": 33554393
+}
