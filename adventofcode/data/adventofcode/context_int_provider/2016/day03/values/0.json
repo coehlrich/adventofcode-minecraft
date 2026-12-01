@@ -1,0 +1,5 @@
+{
+    "type": "storage",
+    "storage": "adventofcode:2016/day03",
+    "path": "test_values[0]"
+}
