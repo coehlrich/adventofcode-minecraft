@@ -1,0 +1,31 @@
+{
+    "type": "max",
+    "inputs": [
+        "adventofcode:2016/day04/get/a",
+        "adventofcode:2016/day04/get/b",
+        "adventofcode:2016/day04/get/c",
+        "adventofcode:2016/day04/get/d",
+        "adventofcode:2016/day04/get/e",
+        "adventofcode:2016/day04/get/f",
+        "adventofcode:2016/day04/get/g",
+        "adventofcode:2016/day04/get/h",
+        "adventofcode:2016/day04/get/i",
+        "adventofcode:2016/day04/get/j",
+        "adventofcode:2016/day04/get/k",
+        "adventofcode:2016/day04/get/l",
+        "adventofcode:2016/day04/get/m",
+        "adventofcode:2016/day04/get/n",
+        "adventofcode:2016/day04/get/o",
+        "adventofcode:2016/day04/get/p",
+        "adventofcode:2016/day04/get/q",
+        "adventofcode:2016/day04/get/r",
+        "adventofcode:2016/day04/get/s",
+        "adventofcode:2016/day04/get/t",
+        "adventofcode:2016/day04/get/u",
+        "adventofcode:2016/day04/get/v",
+        "adventofcode:2016/day04/get/w",
+        "adventofcode:2016/day04/get/x",
+        "adventofcode:2016/day04/get/y",
+        "adventofcode:2016/day04/get/z"
+    ]
+}

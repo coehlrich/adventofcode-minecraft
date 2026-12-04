@@ -1,0 +1,1 @@
+$data modify storage adventofcode:2016/day04 current.values.$(char) set compute default integer adventofcode:2016/day04/increment/$(char)

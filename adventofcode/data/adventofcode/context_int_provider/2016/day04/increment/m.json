@@ -1,0 +1,7 @@
+{
+    "type": "add",
+    "inputs": [
+        "adventofcode:2016/day04/get/m",
+        1
+    ]
+}

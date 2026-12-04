@@ -1,0 +1,37 @@
+{
+    "type": "int_value_check",
+    "value": {
+        "type": "add",
+        "inputs": [
+            {
+                "type": "mod",
+                "left": {
+                    "type": "add",
+                    "inputs": [
+                        {
+                            "type": "sub",
+                            "left": {
+                                "type": "storage",
+                                "storage": "adventofcode:2016/day04",
+                                "path": "current.array[0]"
+                            },
+                            "right": 97
+                        },
+                        {
+                            "type": "storage",
+                            "storage": "adventofcode:2016/day04",
+                            "path": "current.sector"
+                        }
+                    ]
+                },
+                "right": 26
+            },
+            97
+        ]
+    },
+    "test": {
+        "type": "storage",
+        "storage": "adventofcode:2016/day04",
+        "path": "current.northpole[0]"
+    }
+}
