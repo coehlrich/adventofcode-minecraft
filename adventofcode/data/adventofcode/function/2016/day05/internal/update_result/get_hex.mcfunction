@@ -1,0 +1,16 @@
+execute if data storage adventofcode:2016/day05 hex{input: 0} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "0", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 1} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "1", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 2} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "2", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 3} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "3", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 4} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "4", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 5} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "5", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 6} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "6", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 7} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "7", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 8} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "8", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 9} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "9", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 10} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "a", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 11} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "b", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 12} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "c", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 13} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "d", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 14} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "e", obfuscated: false}
+execute if data storage adventofcode:2016/day05 hex{input: 15} run return run data modify storage adventofcode:2016/day05 hex.output set value {text: "f", obfuscated: false}

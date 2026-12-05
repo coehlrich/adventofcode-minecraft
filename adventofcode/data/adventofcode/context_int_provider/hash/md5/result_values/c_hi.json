@@ -1,0 +1,56 @@
+{
+    "type": "floor_mod",
+    "left": {
+        "type": "add",
+        "inputs": [
+            {
+                "type": "floor_mod",
+                "left": {
+                    "type": "floor_div",
+                    "left": "adventofcode:hash/md5/values/c0",
+                    "right": {
+                        "type": "pow",
+                        "base": 2,
+                        "exponent": 16
+                    }
+                },
+                "right": {
+                    "type": "pow",
+                    "base": 2,
+                    "exponent": 16
+                }
+            },
+            {
+                "type": "floor_mod",
+                "left": {
+                    "type": "floor_div",
+                    "left": "adventofcode:hash/md5/values/c",
+                    "right": {
+                        "type": "pow",
+                        "base": 2,
+                        "exponent": 16
+                    }
+                },
+                "right": {
+                    "type": "pow",
+                    "base": 2,
+                    "exponent": 16
+                }
+            },
+            {
+                "type": "floor_div",
+                "left": "adventofcode:hash/md5/result_values/c_lo",
+                "right": {
+                    "type": "pow",
+                    "base": 2,
+                    "exponent": 16
+                }
+            }
+        ]
+    },
+    "right": {
+        "type": "pow",
+        "base": 2,
+        "exponent": 16
+    }
+}

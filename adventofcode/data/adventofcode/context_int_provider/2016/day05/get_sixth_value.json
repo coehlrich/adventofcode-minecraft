@@ -1,0 +1,9 @@
+{
+    "type": "floor_mod",
+    "left": {
+        "type": "storage",
+        "storage": "adventofcode:2016/day05",
+        "path": "current_hash[2]"
+    },
+    "right": 16
+}

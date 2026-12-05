@@ -1,0 +1,5 @@
+{
+    "type": "storage",
+    "storage": "adventofcode:hash/md5",
+    "path": "main_loop_array[0].K"
+}

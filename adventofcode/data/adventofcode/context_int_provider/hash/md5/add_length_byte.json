@@ -1,0 +1,33 @@
+{
+    "type": "mod",
+    "left": {
+        "type": "div",
+        "left": {
+            "type": "mul",
+            "inputs": [
+                {
+                    "type": "storage",
+                    "storage": "adventofcode:hash/md5",
+                    "path": "length"
+                },
+                8
+            ]
+        },
+        "right": {
+            "type": "pow",
+            "base": 2,
+            "exponent": {
+                "type": "mul",
+                "inputs": [
+                    {
+                        "type": "storage",
+                        "storage": "adventofcode:hash/md5",
+                        "path": "append_length.byte"
+                    },
+                    8
+                ]
+            }
+        }
+    },
+    "right": 256
+}

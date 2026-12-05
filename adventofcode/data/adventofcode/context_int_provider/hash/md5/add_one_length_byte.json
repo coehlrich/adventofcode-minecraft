@@ -1,0 +1,11 @@
+{
+    "type": "add",
+    "inputs": [
+        {
+            "type": "storage",
+            "storage": "adventofcode:hash/md5",
+            "path": "append_length.byte"
+        },
+        1
+    ]
+}

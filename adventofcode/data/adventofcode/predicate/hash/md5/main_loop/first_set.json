@@ -1,0 +1,12 @@
+{
+    "type": "int_value_check",
+    "value": {
+        "type": "storage",
+        "storage": "adventofcode:hash/md5",
+        "path": "main_loop_array[0].i"
+    },
+    "test": {
+        "min": 0,
+        "max": 15
+    }
+}

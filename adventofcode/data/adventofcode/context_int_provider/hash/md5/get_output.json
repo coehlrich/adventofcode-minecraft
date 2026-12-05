@@ -1,0 +1,9 @@
+{
+    "type": "floor_mod",
+    "left": {
+        "type": "storage",
+        "storage": "adventofcode:hash/md5",
+        "path": "current_output.value"
+    },
+    "right": 256
+}

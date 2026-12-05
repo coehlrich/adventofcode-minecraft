@@ -1,0 +1,3 @@
+execute if data storage adventofcode:2016/day05 result.obfuscated[0] run function adventofcode:2016/day05/internal/update_result/update_part1
+data modify storage adventofcode:2016/day05 update_result.part2 set compute default integer adventofcode:2016/day05/get_sixth_value
+execute if predicate adventofcode:2016/day05/update_part2 run function adventofcode:2016/day05/internal/update_result/update_part2 with storage adventofcode:2016/day05 update_result
