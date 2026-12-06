@@ -1,0 +1,9 @@
+{
+    "type": "int_value_check",
+    "value": {
+        "type": "storage",
+        "storage": "adventofcode:2016/day07",
+        "path": "current.int_array[0]"
+    },
+    "test": 93
+}

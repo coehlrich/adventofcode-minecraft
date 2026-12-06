@@ -1,0 +1,11 @@
+{
+    "type": "add",
+    "inputs": [
+        {
+            "type": "storage",
+            "storage": "adventofcode:2016/day07",
+            "path": "result.part1"
+        },
+        1
+    ]
+}

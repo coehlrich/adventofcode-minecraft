@@ -1,0 +1,1 @@
+$return run execute if data storage adventofcode:2016/day07 current.part2{inside: [$(aba)]}
