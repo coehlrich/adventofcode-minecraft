@@ -1,0 +1,3 @@
+$execute unless data storage adventofcode:2016/day06 chars[0][{char: "$(char)"}] run data modify storage adventofcode:2016/day06 chars[0] append value {char: "$(char)", count: 0}
+$data modify storage adventofcode:2016/day06 value set from storage adventofcode:2016/day06 chars[0][{char: "$(char)"}].count
+$data modify storage adventofcode:2016/day06 chars[0][{char: "$(char)"}].count set compute default integer adventofcode:2016/day06/increment_value

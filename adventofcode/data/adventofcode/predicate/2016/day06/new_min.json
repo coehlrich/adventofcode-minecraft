@@ -1,0 +1,15 @@
+{
+    "type": "int_value_check",
+    "value": {
+        "type": "storage",
+        "storage": "adventofcode:2016/day06",
+        "path": "chars[0][0].count"
+    },
+    "test": {
+        "max": {
+            "type": "storage",
+            "storage": "adventofcode:2016/day06",
+            "path": "get_result.min.count"
+        }
+    }
+}
