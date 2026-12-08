@@ -1,0 +1,1 @@
+$execute store result storage adventofcode:2016/day08 current.fill int 1 run fill ~ ~-1 ~ ~$(x) ~-1 ~$(y) white_concrete

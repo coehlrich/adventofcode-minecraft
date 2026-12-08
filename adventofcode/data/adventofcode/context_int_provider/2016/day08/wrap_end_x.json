@@ -1,0 +1,9 @@
+{
+    "type": "sub",
+    "left": 50,
+    "right": {
+        "type": "storage",
+        "storage": "adventofcode:2016/day08",
+        "path": "current.x"
+    }
+}
