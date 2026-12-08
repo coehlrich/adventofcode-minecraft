@@ -1,0 +1,9 @@
+{
+    "type": "div",
+    "left": {
+        "type": "storage",
+        "storage": "adventofcode:2016/day09",
+        "path": "result.part2.lo_pad"
+    },
+    "right": 10
+}

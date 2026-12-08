@@ -1,0 +1,19 @@
+{
+    "type": "add",
+    "inputs": [
+        {
+            "type": "storage",
+            "storage": "adventofcode:2016/day09",
+            "path": "result.part2.hi"
+        },
+        {
+            "type": "div",
+            "left": {
+                "type": "storage",
+                "storage": "adventofcode:2016/day09",
+                "path": "result.part2.lo_raw"
+            },
+            "right": 100000
+        }
+    ]
+}

@@ -1,0 +1,2 @@
+$data modify storage adventofcode:2016/day09 stack[-2].string set string storage adventofcode:2016/day09 stack[-1].string $(length)
+$data modify storage adventofcode:2016/day09 stack[-1].string set string storage adventofcode:2016/day09 stack[-1].string 0 $(length)
